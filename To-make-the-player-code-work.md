@@ -1,0 +1,1 @@
+We want to go back into Unity, create empty by right clicking the ballsprite, name it GroundCheckPoint. Drag GroundCheckPoint into our float in Unity that matches. Then we copy and paste the collider radius. Finally, we create a new layer (top right of the inspector) and name it ground. We put the ground/grass sprites in that layer. And assign GroundLayer as ground in Unity. 
