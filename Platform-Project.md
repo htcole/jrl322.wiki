@@ -1,7 +1,7 @@
-The following is a summary of what we accomplished so far in Unity:
+The following is a summary of what we accomplished so far in Unity:<br>
 
-Interface Orientation
-Using sprites
+Interface Orientation <br>
+Using sprites <br>
 Using the asset store
 Understanding 2d Physics
 Understanding Colliders
